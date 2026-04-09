@@ -1,0 +1,40 @@
+* { box-sizing: border-box; }
+
+body {
+	margin: 0;
+	min-height: 100vh;
+	display: grid;
+	place-items: center;
+	font-family: Georgia, serif;
+	background: #f6ead7;
+	color: #4f2f1e;
+}
+
+h1, .container { text-align: center; }
+
+.container {
+	width: min(90vw, 420px);
+	padding: 1.1rem;
+	background: #fffaf2;
+	border: 1px solid #d8b38a;
+}
+
+#nombreInput, #btnAgregar {
+	width: 100%;
+	padding: 0.65rem;
+	border: 1px solid #cda57a;
+	margin-top: 0.5rem;
+	font: inherit;
+}
+
+#btnAgregar {
+	background: #c97c4c;
+	color: #fff;
+	cursor: pointer;
+}
+
+#btnAgregar:hover { background: #b96b3d; }
+
+#mensaje { min-height: 1.2rem; margin: 0.8rem 0; }
+
+#listaRegistrados { text-align: left; margin: 0.5rem auto 0; padding-left: 1.2rem; }
